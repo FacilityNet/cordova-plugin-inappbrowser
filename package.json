@@ -1,6 +1,6 @@
 {
-  "name": "cordova-plugin-inappbrowser",
-  "version": "6.1.0-dev",
+  "name": "@facilitynet/cordova-plugin-inappbrowser",
+  "version": "6.1.0",
   "description": "Cordova InAppBrowser Plugin",
   "types": "./types/index.d.ts",
   "cordova": {
@@ -11,8 +11,11 @@
       "ios"
     ]
   },
-  "repository": "github:apache/cordova-plugin-inappbrowser",
-  "bugs": "https://github.com/apache/cordova-plugin-inappbrowser/issues",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": "github:FacilityNet/cordova-plugin-inappbrowser",
+  "bugs": "https://github.com/FacilityNet/cordova-plugin-inappbrowser/issues",
   "keywords": [
     "cordova",
     "in",
@@ -47,7 +50,7 @@
         "cordova-ios": ">=6.2.0",
         "cordova": ">=9.0.0"
       },
-      "6.1.0-dev": {
+      "6.1.0": {
         "cordova-android": ">=10.0.0",
         "cordova-ios": ">=6.2.0",
         "cordova": ">=9.0.0"
